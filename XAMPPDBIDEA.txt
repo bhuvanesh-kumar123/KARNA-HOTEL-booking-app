@@ -1,0 +1,53 @@
+I have an existing Karna Hotel website project that currently uses MongoDB.
+
+I have installed XAMPP and successfully started Apache and MySQL.
+
+My phpMyAdmin database is already created:
+
+Database Name: `db_name`
+Host: `localhost`
+Port: `3306`
+Username: `root`
+Password: (empty)
+phpMyAdmin: `http://localhost/phpmyadmin/`
+
+I want to connect my existing Karna Hotel website to this `db_name` database instead of MongoDB.
+
+**Instructions:**
+
+1. First inspect my complete Karna Hotel project.
+2. Identify the frontend, backend and current MongoDB connection.
+3. Understand all existing features and database collections.
+4. Guide me step by step to replace MongoDB with MySQL.
+5. Create the required SQL tables inside my existing `db_name` database.
+6. Configure the backend database connection.
+7. Update all database queries and APIs.
+8. Connect registration, login, food menu, cart, orders, reservations and admin dashboard to MySQL.
+9. Keep my existing frontend design and all functionality unchanged.
+10. Make sure all form submissions and website data are stored in MySQL.
+11. Test all database operations.
+12. Remove MongoDB dependencies only after successful migration.
+
+**IMPORTANT WORKING INSTRUCTIONS:**
+
+- Do not create another database.
+- Use my existing `db_name` database.
+- Do not rebuild my website from scratch.
+- Do not delete existing project files or MongoDB data.
+- Do not change my existing UI design.
+- Do not skip any existing feature.
+
+**HOW I WANT YOU TO WORK:**
+
+Guide me step by step in simple English.
+
+For every step:
+- Explain what I need to do.
+- Tell me which file to open.
+- Provide the exact code to add or modify.
+- Tell me which command to execute.
+- Explain how to verify the result.
+
+Start with project analysis only. Show me the existing architecture and migration plan. Wait for my approval before changing any files.
+
+Complete the migration only after I approve each phase.s

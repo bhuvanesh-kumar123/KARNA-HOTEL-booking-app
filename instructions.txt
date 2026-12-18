@@ -1,0 +1,462 @@
+# MASTER PROMPT – KARNA HOTEL FULL-STACK DEVELOPMENT
+
+Act as a Senior Full-Stack Software Architect, UI/UX Designer, Backend Engineer, Database Architect, Security Engineer, and QA Engineer.
+
+Your task is to independently design and develop a complete, professional, production-ready restaurant website named **KARNA HOTEL**.
+
+Do not create only a frontend demo. Build a fully functional application with frontend, backend, database, authentication, admin dashboard, food ordering, payment integration, and order management.
+
+## 1. PROJECT OVERVIEW
+
+Project Name: KARNA HOTEL
+
+Business Type: Indian Restaurant – Vegetarian and Non-Vegetarian.
+
+The website must allow customers to:
+- Browse vegetarian and non-vegetarian food.
+- View food images, descriptions, and prices.
+- Add food to cart.
+- Place orders.
+- Make payments.
+- Track orders.
+- Manage their profiles.
+- View previous orders.
+
+All customer information, orders, payments, food details, and other business data must be stored persistently in the database.
+
+## 2. TECHNOLOGY STACK
+
+Frontend:
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- Axios
+- Context API or Redux Toolkit
+- Lucide React icons
+
+Backend:
+- Node.js
+- Express.js
+- REST API architecture
+- JWT authentication
+- bcrypt password hashing
+- Input validation
+- Centralized error handling
+
+Database:
+- MongoDB
+- Mongoose ODM
+
+Additional integrations:
+- Cloudinary for food images.
+- Razorpay for online payments.
+- Email notifications.
+- Google Maps integration where applicable.
+
+Use environment variables for all API keys and credentials.
+
+## 3. PREMIUM UI/UX DESIGN
+
+Create an attractive premium Indian restaurant website.
+
+Brand identity:
+- Name: KARNA HOTEL
+- Theme: Premium Indian restaurant.
+- Primary colors: Deep maroon, charcoal black, warm gold, and cream.
+- Responsive design.
+- Premium food photography.
+- Smooth animations.
+- Professional typography.
+- Attractive hover effects.
+- Modern cards and navigation.
+- Mobile-first layout.
+
+Avoid generic templates and unfinished sections.
+
+## 4. CUSTOMER FRONTEND MODULES
+
+Develop the following pages:
+
+1. Home Page
+2. About Us
+3. Complete Food Menu
+4. Vegetarian Menu
+5. Non-Vegetarian Menu
+6. Food Details
+7. Shopping Cart
+8. Checkout
+9. Payment
+10. Order Confirmation
+11. Live Order Status
+12. Customer Registration
+13. Customer Login
+14. Customer Profile
+15. My Orders
+16. Contact Us
+17. Table Reservation
+18. Offers and Discounts
+19. Reviews and Ratings
+20. FAQ
+21. Privacy Policy
+22. Terms and Conditions
+
+## 5. FOOD MENU MANAGEMENT
+
+Create the following food categories:
+
+VEG:
+- Idli
+- Dosa
+- Pongal
+- Poori
+- Veg Meals
+- Paneer Butter Masala
+- Chapati
+- Veg Biryani
+- Gobi 65
+- Parotta
+
+NON-VEG:
+- Chicken Biryani
+- Mutton Biryani
+- Chicken 65
+- Chicken Curry
+- Mutton Curry
+- Fish Fry
+- Egg Biryani
+- Pepper Chicken
+- Chicken Fried Rice
+- Non-Veg Meals
+
+Each food item must contain:
+- Food name
+- Description
+- Price
+- Image
+- Veg / Non-Veg classification
+- Category
+- Availability
+- Preparation time
+- Bestseller status
+- Discount price where applicable
+- Stock availability
+
+Allow admins to add new food items and update or delete existing items.
+
+Do not hardcode menu data as the permanent data source. Fetch menu information from MongoDB through backend APIs.
+
+## 6. CUSTOMER AUTHENTICATION
+
+Implement:
+- Customer registration.
+- Login and logout.
+- Secure password hashing.
+- JWT authentication.
+- Protected customer routes.
+- Forgot password and reset password.
+- Profile management.
+- Address management.
+
+Never store plain-text passwords.
+
+## 7. SHOPPING CART AND ORDERING
+
+Implement:
+- Add to cart.
+- Remove from cart.
+- Increase/decrease quantity.
+- Calculate subtotal.
+- Calculate taxes.
+- Calculate delivery charges.
+- Apply coupon codes.
+- Calculate final amount.
+- Checkout.
+- Save customer delivery details.
+- Generate unique order ID.
+
+Cart and order data must persist appropriately in MongoDB.
+
+Validate prices and totals on the backend. Never trust amounts submitted directly by the frontend.
+
+## 8. PAYMENT SYSTEM
+
+Integrate Razorpay test mode initially.
+
+Support:
+- UPI
+- Cards
+- Net Banking
+- Cash on Delivery
+
+Implement secure payment order creation and server-side payment verification.
+
+Maintain payment records in MongoDB.
+
+Never mark an order as paid based only on a frontend success message.
+
+## 9. ORDER TRACKING
+
+Create the following order statuses:
+
+- Order Placed
+- Confirmed
+- Preparing
+- Ready
+- Out for Delivery
+- Delivered
+- Cancelled
+
+Customers must see their order status in their dashboard.
+
+Admin and kitchen staff must be able to update order status.
+
+Use polling or WebSockets for real-time updates where appropriate.
+
+## 10. ADMIN DASHBOARD
+
+Create a separate secure admin panel.
+
+Dashboard analytics:
+- Total Revenue
+- Total Orders
+- Total Customers
+- Today's Orders
+- Pending Orders
+- Completed Orders
+- Popular Food Items
+- Monthly Revenue Chart
+- Daily Sales Chart
+
+Admin management modules:
+- Food Management
+- Category Management
+- Order Management
+- Customer Management
+- Payment Management
+- Coupon Management
+- Offers Management
+- Table Reservations
+- Reviews Management
+- Inventory Management
+- Reports and Analytics
+- Staff Management
+- Restaurant Settings
+
+Implement role-based access control.
+
+Roles:
+- Super Admin
+- Admin
+- Kitchen Staff
+- Customer
+
+Never expose administrative functionality to ordinary customers.
+
+## 11. KITCHEN MANAGEMENT
+
+Build a separate kitchen dashboard.
+
+Features:
+- View incoming orders.
+- View food quantities.
+- View special instructions.
+- Accept orders.
+- Update preparation status.
+- Mark orders as ready.
+- Filter orders by status.
+
+## 12. TABLE RESERVATION
+
+Customers should be able to:
+- Select reservation date.
+- Select time.
+- Enter number of guests.
+- Enter contact details.
+- Submit reservation.
+
+Prevent double-booking using backend availability validation.
+
+Store reservations in MongoDB.
+
+## 13. DATABASE ARCHITECTURE
+
+Create proper MongoDB schemas and relationships for:
+
+- Users
+- Products
+- Categories
+- Carts
+- Orders
+- Payments
+- Addresses
+- Coupons
+- Reviews
+- Reservations
+- Inventory
+- Notifications
+- RestaurantSettings
+
+Use validation, indexes, timestamps, and appropriate references.
+
+All user-generated data must be stored in MongoDB.
+
+Implement database connection error handling and environment configuration.
+
+## 14. SECURITY
+
+Implement:
+- Password hashing.
+- JWT authentication.
+- Role-based authorization.
+- Input validation.
+- Rate limiting.
+- Helmet security headers.
+- CORS configuration.
+- Secure error handling.
+- MongoDB injection protection.
+- File upload validation.
+- Environment variable protection.
+- Payment verification.
+
+Do not expose API secrets or database credentials.
+
+## 15. BACKEND API
+
+Create organized REST APIs for:
+
+/api/auth
+/api/users
+/api/products
+/api/categories
+/api/cart
+/api/orders
+/api/payments
+/api/coupons
+/api/reviews
+/api/reservations
+/api/inventory
+/api/admin
+/api/notifications
+
+Use controllers, services, models, routes, middleware, and validators.
+
+Provide consistent API responses and meaningful HTTP status codes.
+
+## 16. PROJECT STRUCTURE
+
+Create a clean structure:
+
+karna-hotel/
+  frontend/
+    src/
+      components/
+      pages/
+      layouts/
+      hooks/
+      context/
+      services/
+      assets/
+      utils/
+  backend/
+    config/
+    controllers/
+    middleware/
+    models/
+    routes/
+    services/
+    validators/
+    utils/
+  docs/
+  tests/
+  README.md
+  .gitignore
+
+You may improve this structure if necessary.
+
+## 17. TESTING
+
+Implement:
+- Backend API tests.
+- Authentication tests.
+- Product CRUD tests.
+- Cart tests.
+- Order tests.
+- Payment verification tests.
+- Admin authorization tests.
+- Frontend component tests.
+- End-to-end customer ordering tests.
+
+Fix all errors before considering the project complete.
+
+## 18. DEVELOPMENT RULES
+
+IMPORTANT:
+
+1. Do not stop after generating the homepage.
+2. Do not create non-functional buttons.
+3. Do not use fake database persistence.
+4. Do not use localStorage as the primary database.
+5. All important operations must communicate with backend APIs.
+6. All customer orders must be saved in MongoDB.
+7. All admin changes must update the database.
+8. All forms must have proper validation.
+9. Do not hardcode secrets.
+10. Do not leave TODO placeholders for essential functionality.
+11. Use realistic sample data only for initial development and clearly separate it from production data.
+12. Build reusable components.
+13. Maintain consistent UI across every page.
+14. Make the website fully responsive.
+15. Provide setup and deployment documentation.
+
+## 19. AUTONOMOUS DEVELOPMENT
+
+Think independently and make professional decisions wherever details are missing.
+
+Do not ask me about minor UI or implementation decisions.
+
+If a critical business decision is missing, ask me one clear question and wait for my answer.
+
+Before implementation:
+- Analyze the project requirements.
+- Design the system architecture.
+- Design the database schemas.
+- Define API endpoints.
+- Create a development roadmap.
+
+Then implement phase by phase.
+
+After each phase:
+- Explain what was developed.
+- List files created or modified.
+- Explain how to run it.
+- Test the functionality.
+- Fix errors before moving to the next phase.
+
+## 20. FINAL EXPECTATION
+
+Deliver a complete, working KARNA HOTEL restaurant platform.
+
+The final application must have:
+- Professional customer website.
+- Fully working frontend.
+- Fully working backend.
+- Connected MongoDB database.
+- Customer authentication.
+- Functional shopping cart.
+- Real order creation and persistence.
+- Payment integration.
+- Admin dashboard.
+- Kitchen dashboard.
+- Order tracking.
+- Reservation management.
+- Analytics.
+- Security.
+- Testing.
+- Deployment instructions.
+
+Start with SYSTEM ARCHITECTURE AND DATABASE DESIGN ONLY.
+
+Do not generate the entire project in one response. Wait for my approval before implementing the next phase.
+
+Your responsibility is to build a real full-stack application, not just a visual prototype.
